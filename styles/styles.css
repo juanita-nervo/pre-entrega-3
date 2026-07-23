@@ -1,0 +1,93 @@
+/* generales */
+* { margin: 0; padding: 0; }
+
+body{
+    font-family: Quicksand, Helvetica, sans-serif;
+}
+
+/* HEADER */
+
+header{
+    background-color: #fff6cc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Logo */
+header img{
+    width: 120px;
+    height: auto;
+}
+/* Nombre de la marca */
+header p{
+    font-size: 32px;
+    font-weight: bold;
+    color: #b35e3c;
+}
+
+/* Enlaces */
+nav a{
+    text-decoration: none;
+    color: #572c10;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* main */  
+main{
+    margin-left: 25px;
+    gap: 20px;
+}
+
+h1{
+    padding: 30px;
+    font-size: 48px;
+    color: #b35e3c;
+    text-align: center;
+}
+
+p{
+    padding: 10px;
+    font-size: 18px;
+    color: #2c2b2a;
+}
+
+img{
+    padding: 20px;
+    width: 300px;
+    height: auto;
+}
+
+h2{
+    padding: 15px;
+    font-size: 32px;
+    color: #b35e3c;
+}
+
+h3{
+    padding: 10px;
+    font-size: 24px;
+    color: #b35e3c;
+}
+
+/* footer */    
+footer{
+    background-color: #e8d9d0;
+    text-align: center;
+    padding: 20px;
+}
+
+footer ul{
+    list-style: none;
+}
+
+footer a{
+    text-decoration: none;
+    color: black;
+}
+
+footer p{
+    font-size: 14px;
+    color: #2c2b2a;
+}
+
